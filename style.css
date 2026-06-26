@@ -1,0 +1,98 @@
+/* Clean, Modern, and Accessible Design */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    background: linear-gradient(135deg, #eef5f0 0%, #dfede2 100%);
+    color: #2d3748;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 24px;
+}
+
+.container {
+    width: 100%;
+    max-width: 700px;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px -5px rgba(46, 111, 64, 0.1), 0 8px 10px -6px rgba(46, 111, 64, 0.05);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+h1 {
+    color: #1e4a2a;
+    margin-bottom: 24px;
+    font-size: 2.25rem;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+}
+
+.video-wrapper {
+    width: 100%;
+    margin-bottom: 24px;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #1a202c;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+video {
+    display: block;
+}
+
+.description {
+    font-size: 1.05rem;
+    color: #4a5568;
+    margin-bottom: 32px;
+    text-align: justify;
+}
+
+button {
+    background-color: #2e6f40;
+    color: #ffffff;
+    border: none;
+    padding: 14px 32px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px -1px rgba(46, 111, 64, 0.2);
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+button:hover {
+    background-color: #22522e;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px -2px rgba(46, 111, 64, 0.3);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+button:focus {
+    outline: 3px solid #8fc99b;
+    outline-offset: 2px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+    .container {
+        padding: 24px;
+    }
+    h1 {
+        font-size: 1.75rem;
+    }
+    button {
+        width: 100%;
+    }
+}
